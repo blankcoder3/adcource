@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Master Meta Ads with AI | Your Brand Name</title>
+<style>
+/* ========== GLOBAL RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Inter", Arial, sans-serif;
+  color: #111827;
+  background: #ffffff;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ========== REUSABLES ========== */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ========== HEADER ========== */
+.header-bar {
+  background: linear-gradient(90deg, #1e3a8a, #7c3aed);
+  color: #fff;
+  text-align: center;
+  padding: 12px 0;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.header-bar span {
+  background: #fbbf24;
+  color: #111827;
+  padding: 3px 10px;
+  border-radius: 20px;
+  margin-left: 6px;
+}
+
+/* ========== HERO SECTION ========== */
+.hero {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 800;
+  margin-bottom: 16px;
+  background: linear-gradient(135deg, #fff, #c4b5fd);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero p {
+  font-size: 1.1rem;
+  color: #d1d5db;
+  max-width: 600px;
+  margin: 0 auto 32px;
+}
+.hero .cta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+.hero .btn {
+  padding: 16px 36px;
+  border-radius: 40px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn-primary {
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: #fff;
+  box-shadow: 0 10px 20px rgba(16, 185, 129, 0.3);
+}
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(16, 185, 129, 0.4);
+}
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  backdrop-filter: blur(6px);
+}
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ========== TRUST SECTION ========== */
+.trust {
+  background: #f9fafb;
+  padding: 50px 0;
+}
+.trust h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1e3a8a;
+  margin-bottom: 40px;
+}
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+.trust-card {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+.trust-card p {
+  color: #4b5563;
+  margin-top: 10px;
+}
+
+/* ========== GUARANTEE ========== */
+.guarantee {
+  background: #f9fafb;
+  padding: 60px 20px;
+  text-align: center;
+}
+.guarantee-box {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #fff;
+  border: 2px solid #10b981;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(16, 185, 129, 0.15);
+}
+.guarantee-box h3 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  color: #065f46;
+}
+.guarantee-box p {
+  color: #4b5563;
+}
+
+/* ========== FINAL CTA ========== */
+.final-cta {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+.final-cta h2 {
+  font-size: 2.3rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+.final-cta p {
+  color: #cbd5e1;
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+.urgency {
+  display: inline-block;
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid #ef4444;
+  color: #fca5a5;
+  padding: 10px 20px;
+  border-radius: 50px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* ========== FOOTER ========== */
+footer {
+  background: #0f172a;
+  color: #9ca3af;
+  text-align: center;
+  padding: 30px 10px;
+}
+footer a {
+  color: #60a5fa;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (min-width: 768px) {
+  .hero .cta {
+    flex-direction: row;
+  }
+  .btn {
+    font-size: 1.1rem;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header-bar">
+  🚀 Limited Offer: Lifetime Access for ₹499 <span>80% OFF</span>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Master Meta Ads with AI — in 30 Minutes</h1>
+  <p>Learn the AI-powered system that helps businesses and freelancers create profitable ad campaigns fast — even if you're a beginner.</p>
+  <div class="cta">
+    <a href="#pricing" class="btn btn-primary">🎯 Enroll Now for ₹499</a>
+    <a href="#trust" class="btn btn-secondary">📈 See Real Results</a>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section id="trust" class="trust">
+  <div class="container">
+    <h2>What Students Are Saying</h2>
+    <div class="trust-grid">
+      <div class="trust-card">
+        ⭐⭐⭐⭐⭐
+        <p>"Got 40+ leads for my restaurant in 2 days using this method!"<br><strong>– Sarah M., Restaurant Owner</strong></p>
+      </div>
+      <div class="trust-card">
+        ⭐⭐⭐⭐⭐
+        <p>"Finally a course that works! Generated real property leads in 3 days."<br><strong>– Michael T., Real Estate Marketer</strong></p>
+      </div>
+      <div class="trust-card">
+        ⭐⭐⭐⭐⭐
+        <p>"Straightforward, no fluff — 100% actionable."<br><strong>– Jessica L., Makeup Artist</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="pricing" style="
+  background: linear-gradient(135deg, #1e3a8a, #7c3aed);
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+">
+  <div style="max-width: 600px; margin: 0 auto;">
+    <h2 style="font-size: clamp(1.8rem, 5vw, 2.5rem); font-weight: 800; margin-bottom: 16px;">
+      Your Shortcut to Ad Success
+    </h2>
+    <p style="font-size: 1.05rem; color: #dbeafe; margin-bottom: 40px;">
+      Master high-converting ad creation with the AI Ad Course — designed for business owners & freelancers.
+    </p>
+    <div style="
+      background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.05));
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 20px;
+      padding: 32px 24px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      text-align: center;
+      margin-bottom: 30px;
+    ">
+      <div style="font-size: 1.2rem; text-decoration: line-through; color: #cbd5e1;">
+        ₹2,499
+      </div>
+      <div style="font-size: clamp(2.2rem, 8vw, 3.5rem); font-weight: 800; color: #fbbf24; margin: 8px 0;">
+        ₹499
+      </div>
+      <div style="color: #e2e8f0; margin-bottom: 24px;">One-Time Payment • Lifetime Access</div>
+      <ul style="list-style: none; padding: 0; margin: 0 auto; max-width: 280px; text-align: left;">
+        <li style="padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.15);">
+          ✅ 6 Complete Video Modules
+        </li>
+        <li style="padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.15);">
+          ✅ AI Prompts & Templates
+        </li>
+        <li style="padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.15);">
+          ✅ Ad Copy Swipe File
+        </li>
+        <li style="padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.15);">
+          ✅ Private Community
+        </li>
+        <li style="padding: 10px 0;">✅ Lifetime Updates</li>
+      </ul>
+    </div>
+    <a href="#" style="
+      display: inline-block;
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.1rem;
+      border-radius: 50px;
+      padding: 16px 40px;
+      box-shadow: 0 8px 25px rgba(16,185,129,0.3);
+      transition: all 0.3s ease;
+    " onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform='translateY(0)'">
+      🎯 Enroll Now
+    </a>
+    <p style="margin-top: 12px; font-size: 0.95rem; color: #cbd5e1;">
+      🔒 Secure Checkout • Instant Access
+    </p>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<section class="guarantee">
+  <div class="guarantee-box">
+    <h3>30-Day Money-Back Guarantee</h3>
+    <p>Try the course risk-free. If you don't see results, get a full refund — no questions asked.</p>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="urgency">⏰ Offer Ends Soon!</div>
+  <h2>Ready to Launch Your Profitable Ads?</h2>
+  <p>Join 500+ students who transformed their results with AI-powered ad mastery.</p>
+  <a href="#pricing" class="btn btn-primary">🎯 Enroll Now for ₹499</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  📍 Your City, Your State | 📞 <a href="tel:+15555551234">+1 (555) 555-1234</a> | ✉️ <a href="mailto:hello@yourbrand.com">hello@yourbrand.com</a>
+  <br><br>
+  © 2025 Your Brand Name. All rights reserved.
+</footer>
+
+</body>
+</html>
